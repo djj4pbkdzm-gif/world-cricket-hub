@@ -1,0 +1,8 @@
+{
+  "name": "World Cricket Hub",
+  "short_name": "Cricket Hub",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07130f",
+  "theme_color": "#07130f"
+}
